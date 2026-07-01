@@ -1,0 +1,38 @@
+crazygl-hero[data-crazygl="floating-product"] {
+	canvas.crazygl-floating-canvas {
+		display: block;
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+	}
+
+	.crazygl-floating-content {
+		max-width: min(560px, 50vw);
+		color: #fff;
+
+		crazygl-heading,
+		h1 {
+			color: #fff;
+			text-shadow:
+				0 1px 0 rgba(255, 255, 255, 0.18),
+				0 4px 28px rgba(0, 0, 0, 0.55),
+				0 0 80px rgba(255, 220, 160, 0.10);
+		}
+
+		crazygl-subheading,
+		p {
+			color: rgba(255, 255, 255, 0.86);
+			text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+		}
+	}
+
+	.crazygl-floating-readiness {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		opacity: 0;
+		pointer-events: none;
+		visibility: hidden;
+	}
+}
